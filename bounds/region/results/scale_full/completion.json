@@ -1,0 +1,11 @@
+{
+  "stage": "scale",
+  "pilot": false,
+  "records": 4000,
+  "failed_records": 0,
+  "new_records": 4000,
+  "record_cpu_s": 578.4444691980009,
+  "record_wall_s": 578.4740290838236,
+  "invocation_wall_s": 579.1388580850034,
+  "peak_rss_kib": 144368
+}

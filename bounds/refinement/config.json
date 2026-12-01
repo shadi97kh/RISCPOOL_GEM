@@ -1,0 +1,18 @@
+{
+ "budgets": [1, 8, 32, 128],
+ "fixtures": [0, 1, 2, 3, 4],
+ "sigmas": [0.05, 0.2],
+ "factors": [1, 1.25, 3],
+ "pilot_replicates": [0, 1],
+ "final_replicates": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21],
+ "alpha_source": 0.025,
+ "alpha_calibration": 0.025,
+ "endpoint_gap_tolerance": 0.0001,
+ "scale_log_tolerance": 1e-06,
+ "witness_residual_tolerance": 1e-10,
+ "witness_constraint_tolerance": 1e-10,
+ "nesting_discrepancy_tolerance": 1e-08,
+ "coverage_tolerance": 1e-08,
+ "thresholds": [0.25, 0.5, 0.75],
+ "decision_guard": 1e-09
+}

@@ -1,0 +1,10 @@
+{
+  "completed_observations": 600,
+  "completed_budget_records": 2300,
+  "planned_budget_records": 2400,
+  "not_run_budget_records": 100,
+  "baseline_saved_endpoint_max_difference": 0.0,
+  "nesting_violations": [],
+  "phase": "final_only",
+  "no_new_noise_or_systems": true
+}

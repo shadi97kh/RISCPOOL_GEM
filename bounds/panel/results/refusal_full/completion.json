@@ -1,0 +1,11 @@
+{
+  "stage": "refusal",
+  "pilot": false,
+  "records": 1200,
+  "failed_records": 0,
+  "new_records": 1200,
+  "record_cpu_s": 11.838000683999981,
+  "record_wall_s": 11.838188610039651,
+  "invocation_wall_s": 11.951054890174419,
+  "peak_rss_kib": 108228
+}

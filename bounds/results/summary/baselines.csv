@@ -1,0 +1,3 @@
+kind,replicates,covered,coverage,coverage_ci_lower,coverage_ci_upper,mean_width,fit_attempts,failed_fit_attempts,missing_interval_replicates,max_endpoint_error,mean_seconds,interpretation
+generic,20,20,1.0,0.8388748419471806,1.0,0.43723692353129245,120,0,0,3.4390901237912885e-10,0.03566682527307421,same box; compare to proved endpoint
+profile,200,200,1.0,0.9811546736227335,1.0,0.3283908042417866,1200,1,0,,0.036519792973995206,local optimizer only; profile chi-square cutoff asymptotic

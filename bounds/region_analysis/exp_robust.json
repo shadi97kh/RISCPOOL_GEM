@@ -1,0 +1,246 @@
+{
+ "geometric": {
+  "3|normal": 0.949773,
+  "3|t5": 0.9268455,
+  "3|t3": 0.932076,
+  "3|contam": 0.922375,
+  "3|laplace": 0.911073,
+  "3|skewlognorm": 0.920856,
+  "12|normal": 0.9496805,
+  "12|t5": 0.890654,
+  "12|t3": 0.873555,
+  "12|contam": 0.8495135,
+  "12|laplace": 0.8735395,
+  "12|skewlognorm": 0.838127,
+  "30|normal": 0.9500105,
+  "30|t5": 0.823596,
+  "30|t3": 0.7691535,
+  "30|contam": 0.7241255,
+  "30|laplace": 0.806175,
+  "30|skewlognorm": 0.6991225
+ },
+ "intervals": [
+  {
+   "cell": 0,
+   "n": 3,
+   "sigma": 0.05,
+   "by_kind": {
+    "normal": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t5": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t3": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "contam": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "laplace": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "skewlognorm": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    }
+   }
+  },
+  {
+   "cell": 1,
+   "n": 3,
+   "sigma": 0.2,
+   "by_kind": {
+    "normal": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t5": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t3": {
+     "cov_sharp": 0.98,
+     "cov_region": 0.98,
+     "draws": 100
+    },
+    "contam": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "laplace": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "skewlognorm": {
+     "cov_sharp": 0.98,
+     "cov_region": 0.98,
+     "draws": 100
+    }
+   }
+  },
+  {
+   "cell": 2,
+   "n": 3,
+   "sigma": 0.2,
+   "by_kind": {
+    "normal": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t5": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t3": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "contam": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "laplace": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "skewlognorm": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    }
+   }
+  },
+  {
+   "cell": 3,
+   "n": 12,
+   "sigma": 0.05,
+   "by_kind": {
+    "normal": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t5": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t3": {
+     "cov_sharp": 0.99,
+     "cov_region": 0.99,
+     "draws": 100
+    },
+    "contam": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "laplace": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "skewlognorm": {
+     "cov_sharp": 0.99,
+     "cov_region": 0.99,
+     "draws": 100
+    }
+   }
+  },
+  {
+   "cell": 4,
+   "n": 12,
+   "sigma": 0.2,
+   "by_kind": {
+    "normal": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t5": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t3": {
+     "cov_sharp": 0.99,
+     "cov_region": 0.99,
+     "draws": 100
+    },
+    "contam": {
+     "cov_sharp": 0.99,
+     "cov_region": 0.99,
+     "draws": 100
+    },
+    "laplace": {
+     "cov_sharp": 0.99,
+     "cov_region": 0.99,
+     "draws": 100
+    },
+    "skewlognorm": {
+     "cov_sharp": 1.0,
+     "cov_region": 0.98,
+     "draws": 100
+    }
+   }
+  },
+  {
+   "cell": 5,
+   "n": 30,
+   "sigma": 0.2,
+   "by_kind": {
+    "normal": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "t5": {
+     "cov_sharp": 1.0,
+     "cov_region": 0.99,
+     "draws": 100
+    },
+    "t3": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "contam": {
+     "cov_sharp": 1.0,
+     "cov_region": 0.99,
+     "draws": 100
+    },
+    "laplace": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    },
+    "skewlognorm": {
+     "cov_sharp": 1.0,
+     "cov_region": 1.0,
+     "draws": 100
+    }
+   }
+  }
+ ]
+}

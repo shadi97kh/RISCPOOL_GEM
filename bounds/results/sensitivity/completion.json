@@ -1,0 +1,11 @@
+{
+  "name": "sensitivity",
+  "status": "OK",
+  "records": 2000,
+  "failures": 0,
+  "new_records_this_invocation": 2000,
+  "wall_seconds_this_invocation": 39.92963438015431,
+  "aggregate_record_wall_s": 39.464348622597754,
+  "aggregate_record_cpu_s": 39.45992137500008,
+  "max_rss_kib": 180932
+}

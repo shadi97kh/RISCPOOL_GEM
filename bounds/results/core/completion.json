@@ -1,0 +1,11 @@
+{
+  "name": "simulate",
+  "status": "OK",
+  "records": 7200,
+  "failures": 0,
+  "new_records_this_invocation": 0,
+  "wall_seconds_this_invocation": 0.6487617339007556,
+  "aggregate_record_wall_s": 114.36175946006551,
+  "aggregate_record_cpu_s": 114.36368175699955,
+  "max_rss_kib": 195040
+}

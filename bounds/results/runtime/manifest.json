@@ -1,0 +1,21 @@
+{
+  "config": {
+    "run_id": "runtime",
+    "seed": 64000,
+    "n": [
+      10,
+      100,
+      1000
+    ],
+    "repeats": 20,
+    "targets": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "wall_cap_seconds": 7200
+  },
+  "kind": "runtime"
+}

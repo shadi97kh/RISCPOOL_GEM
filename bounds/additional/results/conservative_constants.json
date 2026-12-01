@@ -1,0 +1,238 @@
+{
+ "p": 0.9501,
+ "eta": 0.0001,
+ "m": 200000,
+ "calibration_seed": 7,
+ "shape": {
+  "tau": 0.6,
+  "rho": 0.7
+ },
+ "k": [
+  190381
+ ],
+ "k_expected": 190381,
+ "k_matches_expected": true,
+ "indexing_checks": {
+  "toy": {
+   "m": 1,
+   "p": 0.5,
+   "eta": 0.25,
+   "k": 2,
+   "expected": 2,
+   "ok": true,
+   "tails": [
+    1.0,
+    0.5,
+    0.0
+   ]
+  },
+  "scan": {
+   "m": 2000,
+   "p": 0.9501,
+   "eta": 0.0001,
+   "scan": 1935,
+   "bisection": 1935,
+   "ok": true
+  },
+  "against_evalcore": {
+   "p": 0.95,
+   "mine": 190362,
+   "evalcore": 190362,
+   "ok": true,
+   "expected": 190362
+  },
+  "all_ok": true
+ },
+ "per_n": {
+  "3": {
+   "n": 3,
+   "m": 200000,
+   "p": 0.9501,
+   "eta": 0.0001,
+   "k": 190381,
+   "k_over_m": 0.951905,
+   "tail_at_k": 9.880330727618237e-05,
+   "tail_at_k_minus_1": 0.00010294917597806012,
+   "order_statistic": 1.916614057089438,
+   "nextafter_steps": 0,
+   "in_sample_count": 190381,
+   "kappa_plugin": 1.9043123872504415,
+   "kappa_conservative": 1.916614057089438,
+   "inflation_pct": 0.6459901180792427,
+   "box_plugin": [
+    2.239430216594615,
+    3.7323836943243585,
+    3.7264316774084727
+   ],
+   "box_conservative": [
+    2.253896714495097,
+    3.7564945241584944,
+    3.7505040578015056
+   ],
+   "zT_plugin": 2.239430216594615,
+   "zT_conservative": 2.253896714495097,
+   "j_plugin": 190000,
+   "in_sample_count_plugin": 190000,
+   "kind": "float64"
+  },
+  "12": {
+   "n": 12,
+   "m": 200000,
+   "p": 0.9501,
+   "eta": 0.0001,
+   "k": 190381,
+   "k_over_m": 0.951905,
+   "tail_at_k": 9.880330727618237e-05,
+   "tail_at_k_minus_1": 0.00010294917597806012,
+   "order_statistic": 1.9250460864347967,
+   "nextafter_steps": 0,
+   "in_sample_count": 190381,
+   "kappa_plugin": 1.9130010227048566,
+   "kappa_conservative": 1.9250460864347967,
+   "inflation_pct": 0.6296423047860822,
+   "box_plugin": [
+    2.249647864133886,
+    3.74941310688981,
+    6.14033821775346
+   ],
+   "box_conservative": [
+    2.263812598795189,
+    3.773020997991982,
+    6.179000384829382
+   ],
+   "zT_plugin": 2.249647864133886,
+   "zT_conservative": 2.263812598795189,
+   "j_plugin": 190000,
+   "in_sample_count_plugin": 190000,
+   "kind": "float64"
+  },
+  "30": {
+   "n": 30,
+   "m": 200000,
+   "p": 0.9501,
+   "eta": 0.0001,
+   "k": 190381,
+   "k_over_m": 0.951905,
+   "tail_at_k": 9.880330727618237e-05,
+   "tail_at_k_minus_1": 0.00010294917597806012,
+   "order_statistic": 1.9414852036180597,
+   "nextafter_steps": 0,
+   "in_sample_count": 190381,
+   "kappa_plugin": 1.9304348126619382,
+   "kappa_conservative": 1.9414852036180597,
+   "inflation_pct": 0.5724301532297638,
+   "box_plugin": [
+    2.2701496243918355,
+    3.783582707319726,
+    8.940384505202145
+   ],
+   "box_conservative": [
+    2.2831446453652866,
+    3.8052410756088113,
+    8.991561961924603
+   ],
+   "zT_plugin": 2.2701496243918355,
+   "zT_conservative": 2.2831446453652866,
+   "j_plugin": 190000,
+   "in_sample_count_plugin": 189999,
+   "kind": "float64"
+  }
+ },
+ "fresh_coverage": {
+  "3": {
+   "n": 3,
+   "draws": 4000000,
+   "blocks": 40,
+   "seed_stream": "rng(1939, 1, 3, block)",
+   "kind": "monte-carlo",
+   "by_box": {
+    "plugin": {
+     "inside": 3798745,
+     "coverage": 0.94968625,
+     "se": 0.00010929578738558218,
+     "wilson": [
+      0.9494716019982163,
+      0.9499000342770074
+     ]
+    },
+    "conservative": {
+     "inside": 3806202,
+     "coverage": 0.9515505,
+     "se": 0.0001073570514099447,
+     "wilson": [
+      0.9513396500471778,
+      0.9517604826473296
+     ]
+    }
+   }
+  },
+  "12": {
+   "n": 12,
+   "draws": 4000000,
+   "blocks": 40,
+   "seed_stream": "rng(1939, 1, 12, block)",
+   "kind": "monte-carlo",
+   "by_box": {
+    "plugin": {
+     "inside": 3799803,
+     "coverage": 0.94995075,
+     "se": 0.0001090233032136221,
+     "wilson": [
+      0.9497366358015056,
+      0.9501639999656857
+     ]
+    },
+    "conservative": {
+     "inside": 3807487,
+     "coverage": 0.95187175,
+     "se": 0.00010701859832750741,
+     "wilson": [
+      0.9516615630921432,
+      0.9520810689853305
+     ]
+    }
+   }
+  },
+  "30": {
+   "n": 30,
+   "draws": 4000000,
+   "blocks": 40,
+   "seed_stream": "rng(1939, 1, 30, block)",
+   "kind": "monte-carlo",
+   "by_box": {
+    "plugin": {
+     "inside": 3800120,
+     "coverage": 0.95003,
+     "se": 0.00010894149702936889,
+     "wilson": [
+      0.9498160460620124,
+      0.9502430895529612
+     ]
+    },
+    "conservative": {
+     "inside": 3807535,
+     "coverage": 0.95188375,
+     "se": 0.00010700593030988689,
+     "wilson": [
+      0.9516735879093883,
+      0.9520930441450368
+     ]
+    }
+   }
+  }
+ },
+ "calibration_cost": {
+  "3": {
+   "calibration_wall_s": 0.062260826118290424
+  },
+  "12": {
+   "calibration_wall_s": 0.14346576388925314
+  },
+  "30": {
+   "calibration_wall_s": 0.28800411615520716
+  }
+ },
+ "note": "k does not depend on n: it is a property of the binomial tail alone. kappa and the box do depend on n through the gauge.",
+ "guarantee": "Let F(kappa) be the true source coverage of the box at multiplier kappa. The k-th smallest of m = 200000 i.i.d. gauge values is used, and k is the smallest integer with P[Bin(m, 0.9501) >= k] <= 1e-4. If F(kappa_conservative) < 0.9501 then the in-sample count at kappa_conservative, which is at least k by construction, would be a Bin(m, F) draw of at least k with probability at most 1e-4. Hence P[F(kappa_conservative) >= 0.9501] >= 1 - 1e-4. Conditional on that calibration event the source coverage is at least 0.9501, and the response coverage of the region interval is at least 0.9501, or 0.9501 - alpha_C with an anchor. Unconditionally the response coverage is at least (1 - 1e-4) 0.9501 >= 0.9501 - 1e-4 = 0.9500. One shape is used throughout, so no multiplicity correction across shapes arises. This is a statement in real arithmetic; the float64 evaluation of the gauge and of the box is reported separately.",
+ "kind": "guarantee plus float64 plus monte-carlo, labelled per field"
+}

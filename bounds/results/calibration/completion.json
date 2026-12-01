@@ -1,0 +1,11 @@
+{
+  "name": "calibration",
+  "status": "OK",
+  "records": 1200,
+  "failures": 0,
+  "new_records_this_invocation": 1200,
+  "wall_seconds_this_invocation": 1.1618408528156579,
+  "aggregate_record_wall_s": 1.0549867115914822,
+  "aggregate_record_cpu_s": 1.0552824019999978,
+  "max_rss_kib": 172584
+}

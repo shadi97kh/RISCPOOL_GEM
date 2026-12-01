@@ -1,0 +1,11 @@
+{
+  "name": "runtime",
+  "status": "OK",
+  "records": 60,
+  "failures": 0,
+  "new_records_this_invocation": 60,
+  "wall_seconds_this_invocation": 0.9276457619853318,
+  "aggregate_record_wall_s": 0.9219849659129977,
+  "aggregate_record_cpu_s": 0.9219034979999997,
+  "max_rss_kib": 182200
+}

@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "methods": {
+    "A": "calibrated rectangle with witness diagnostics",
+    "B": "refinement of the rectangle by sub-boxes",
+    "C": "exact-rational natural interval branch-and-bound"
+  },
+  "ordered_jobs": [
+    [
+      "final_n2_informative_0",
+      "A"
+    ],
+    [
+      "final_n2_informative_0",
+      "B"
+    ],
+    [
+      "final_n2_informative_0",
+      "C"
+    ],
+    [
+      "final_n3_informative_0",
+      "B"
+    ],
+    [
+      "final_n3_informative_0",
+      "C"
+    ],
+    [
+      "final_n3_informative_0",
+      "A"
+    ],
+    [
+      "final_n5_informative_0",
+      "C"
+    ],
+    [
+      "final_n5_informative_0",
+      "A"
+    ],
+    [
+      "final_n5_informative_0",
+      "B"
+    ],
+    [
+      "final_saved10_0_informative",
+      "A"
+    ],
+    [
+      "final_saved10_0_informative",
+      "B"
+    ],
+    [
+      "final_saved10_0_informative",
+      "C"
+    ],
+    [
+      "final_n2_weak_high_noise_0",
+      "B"
+    ],
+    [
+      "final_n2_weak_high_noise_0",
+      "C"
+    ],
+    [
+      "final_n2_weak_high_noise_0",
+      "A"
+    ],
+    [
+      "final_n3_weak_high_noise_0",
+      "C"
+    ],
+    [
+      "final_n3_weak_high_noise_0",
+      "A"
+    ],
+    [
+      "final_n3_weak_high_noise_0",
+      "B"
+    ],
+    [
+      "final_n5_weak_high_noise_0",
+      "A"
+    ],
+    [
+      "final_n5_weak_high_noise_0",
+      "B"
+    ],
+    [
+      "final_n5_weak_high_noise_0",
+      "C"
+    ],
+    [
+      "final_saved10_0_weak_high_noise",
+      "B"
+    ],
+    [
+      "final_saved10_0_weak_high_noise",
+      "C"
+    ],
+    [
+      "final_saved10_0_weak_high_noise",
+      "A"
+    ],
+    [
+      "final_n2_informative_1",
+      "C"
+    ],
+    [
+      "final_n2_informative_1",
+      "A"
+    ],
+    [
+      "final_n2_informative_1",
+      "B"
+    ],
+    [
+      "final_n3_informative_1",
+      "A"
+    ],
+    [
+      "final_n3_informative_1",
+      "B"
+    ],
+    [
+      "final_n3_informative_1",
+      "C"
+    ],
+    [
+      "final_n5_informative_1",
+      "B"
+    ],
+    [
+      "final_n5_informative_1",
+      "C"
+    ],
+    [
+      "final_n5_informative_1",
+      "A"
+    ],
+    [
+      "final_saved10_1_informative",
+      "C"
+    ],
+    [
+      "final_saved10_1_informative",
+      "A"
+    ],
+    [
+      "final_saved10_1_informative",
+      "B"
+    ],
+    [
+      "final_n2_weak_high_noise_1",
+      "A"
+    ],
+    [
+      "final_n2_weak_high_noise_1",
+      "B"
+    ],
+    [
+      "final_n2_weak_high_noise_1",
+      "C"
+    ],
+    [
+      "final_n3_weak_high_noise_1",
+      "B"
+    ],
+    [
+      "final_n3_weak_high_noise_1",
+      "C"
+    ],
+    [
+      "final_n3_weak_high_noise_1",
+      "A"
+    ],
+    [
+      "final_n5_weak_high_noise_1",
+      "C"
+    ],
+    [
+      "final_n5_weak_high_noise_1",
+      "A"
+    ],
+    [
+      "final_n5_weak_high_noise_1",
+      "B"
+    ],
+    [
+      "final_saved10_1_weak_high_noise",
+      "A"
+    ],
+    [
+      "final_saved10_1_weak_high_noise",
+      "B"
+    ],
+    [
+      "final_saved10_1_weak_high_noise",
+      "C"
+    ]
+  ],
+  "pilot_ids": [
+    "pilot_n2_informative_99",
+    "pilot_n2_weak_high_noise_99"
+  ],
+  "per_instance_seconds": 3.0,
+  "runtime_checkpoints": [
+    0.1,
+    0.5,
+    2.0
+  ],
+  "endpoint_tolerances": [
+    0.001,
+    0.0001
+  ],
+  "specialized_max_leaves": 128,
+  "generic_max_leaves": 256,
+  "refinement_settings": {
+    "alpha_source": 0.025,
+    "alpha_calibration": 0.025,
+    "endpoint_gap_tolerance": 0.0001,
+    "scale_log_tolerance": 1e-06,
+    "witness_constraint_tolerance": 1e-10,
+    "witness_residual_tolerance": 1e-10,
+    "nesting_discrepancy_tolerance": 1e-08
+  },
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i9-9900K CPU @ 3.60GHz",
+    "primary_workers": 1,
+    "BLAS_OpenMP_threads": 1,
+    "python": "3.13.12"
+  },
+  "weights": "equal weight per case; stratified descriptive summaries, no CI over paired methods/targets",
+  "same_set": "F={(q,a) in Q x A: calibration(q,a) in C}; all three methods receive identical rounded input intervals; no likelihood region comparator",
+  "stopping": "strict1e-4 maximum requested-target endpoint gap or3s orleafcap; primary1e-3 crossing recorded; missing witnesses unresolved; failures retained",
+  "time_to_tolerance": "all cases denominator; no event censored at actual work time; numerical diagnostic for A/B, rigorous input-set enclosure gap for C",
+  "generic_structure": "natural interval extension in q,a; no specialized envelope, target cancellation or scale projection engine",
+  "selection": "dimensions2,3,5 x2 regimes x2fixed fixture seeds; dimension10 saved fixtures0,1/replicate2 x2fixed conditions. Case selection input-only.",
+  "source_alpha": 0.025,
+  "calibration_alpha": 0.025,
+  "confidence_scope": "known-noise logit model; the small cases are synthetic",
+  "GPU": "not used: all cases run on one CPU worker"
+}

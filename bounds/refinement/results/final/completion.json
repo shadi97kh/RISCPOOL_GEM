@@ -1,0 +1,1 @@
+{"planned_observations": 600, "planned_budget_records": 2400, "completed_budget_records": 2300, "new_records": 2300, "capped": true, "invocation": {"phase": "final", "cpu_s": 6412.489704916, "wall_s": 6412.750779676251, "new_records": 2300, "capped": true, "max_rss_kib": 105052, "utc": "2026-09-22T05:40:35Z"}}

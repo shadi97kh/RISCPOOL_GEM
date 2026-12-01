@@ -1,0 +1,23 @@
+{
+  "completed_stages": [
+    "global_pilot",
+    "runtime_full",
+    "A_full",
+    "A_pilot",
+    "C_full",
+    "B_pilot",
+    "global_full",
+    "runtime_pilot",
+    "C_pilot",
+    "refusal_full",
+    "B_full",
+    "refusal_pilot"
+  ],
+  "record_cpu_s": 1047.709515574995,
+  "record_wall_s": 1047.791113616433,
+  "failed_records": 0,
+  "optimizer_starts_B": 108000,
+  "failed_optimizer_starts_B": 283,
+  "core_mean_relative_gain_from_means": 0.004065613649638755,
+  "core_equal_scenarios": 12
+}

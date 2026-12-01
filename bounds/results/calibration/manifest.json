@@ -1,0 +1,23 @@
+{
+  "config": {
+    "run_id": "calibration",
+    "seed": 61000,
+    "n": 10,
+    "sigma": [
+      0.05,
+      0.2
+    ],
+    "a_ratio": 0.1,
+    "calibration_factors": {
+      "informative": 3.0,
+      "near_null": 1.001,
+      "no_op": 1.0
+    },
+    "replicates": 200,
+    "target": 0,
+    "alpha": 0.05,
+    "wall_cap_seconds": 7200,
+    "note": "exact baseline, noisy calibration target only"
+  },
+  "kind": "calibration"
+}

@@ -1,0 +1,108 @@
+{
+  "stage": "runtime",
+  "pilot": false,
+  "config": {
+    "version": 2,
+    "seed": 2027092102,
+    "alpha": 0.05,
+    "wall_cap_seconds": 7200,
+    "fixtures": 5,
+    "replicates_B": 200,
+    "replicates_A": 100,
+    "replicates_C": 200,
+    "thresholds": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "cal_factors": [
+      1,
+      1.001,
+      1.05,
+      1.25,
+      2,
+      3
+    ],
+    "sigmas_A": [
+      0.05,
+      0.2
+    ],
+    "cells": [
+      {
+        "n": 3,
+        "family": 0,
+        "dominant": false,
+        "center": -2,
+        "perturb": "increase",
+        "sigma": 0.05,
+        "ab": [
+          0.0001,
+          100
+        ]
+      },
+      {
+        "n": 3,
+        "family": 0,
+        "dominant": false,
+        "center": -2,
+        "perturb": "increase",
+        "sigma": 0.2,
+        "ab": [
+          0.0001,
+          100
+        ]
+      },
+      {
+        "n": 3,
+        "family": 2,
+        "dominant": true,
+        "center": 2,
+        "perturb": "sparse_decrease",
+        "sigma": 0.2,
+        "ab": [
+          0.01,
+          1
+        ]
+      },
+      {
+        "n": 12,
+        "family": 3,
+        "dominant": false,
+        "center": 0,
+        "perturb": "mixed",
+        "sigma": 0.05,
+        "ab": [
+          0.0001,
+          100
+        ]
+      },
+      {
+        "n": 12,
+        "family": 3,
+        "dominant": false,
+        "center": 0,
+        "perturb": "mixed",
+        "sigma": 0.2,
+        "ab": [
+          0.0001,
+          100
+        ]
+      },
+      {
+        "n": 30,
+        "family": 5,
+        "dominant": true,
+        "center": 1,
+        "perturb": "sparse_increase",
+        "sigma": 0.2,
+        "ab": [
+          0.01,
+          1
+        ]
+      }
+    ],
+    "maxiter": 300,
+    "ftol": 1e-10,
+    "runtime_repeats": 10
+  }
+}

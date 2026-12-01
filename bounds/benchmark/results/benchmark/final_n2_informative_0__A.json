@@ -1,0 +1,324 @@
+{
+  "budget": 1,
+  "status": "interval",
+  "lower": [
+    0.27181200626672364,
+    0.4071670220112082
+  ],
+  "upper": [
+    0.32781400934472205,
+    0.4894266182827436
+  ],
+  "baseline_lower": [
+    0.27181200626672364,
+    0.4071670220112082
+  ],
+  "baseline_upper": [
+    0.32781400934472205,
+    0.4894266182827436
+  ],
+  "inner_width": [
+    0.048311677269175235,
+    0.0784118484902
+  ],
+  "lower_endpoint_gap": [
+    0.003556355092837804,
+    0.0036278098487542154
+  ],
+  "upper_endpoint_gap": [
+    0.004133970715985369,
+    0.00021993793258118233
+  ],
+  "leaf_count": 1,
+  "splits": 0,
+  "node_calculations": 1,
+  "discarded_children": 0,
+  "blocked_leaves": 0,
+  "unresolved_transactions": 0,
+  "witnesses_attempted": 5,
+  "witnesses_accepted": 5,
+  "witness_failures": 0,
+  "stop_reason": "completed_rectangle",
+  "no_op": false,
+  "no_op_contraction": null,
+  "raw_nesting_discrepancy_max": 0.0,
+  "baseline_match_max": null,
+  "formal_outward_certificate": false,
+  "elapsed_seconds": 0.0901791388168931,
+  "maximum_gap": 0.004133970715985369,
+  "witnesses": {
+    "lower": [
+      {
+        "q": [
+          0.2798821588806616,
+          0.4283710563605901
+        ],
+        "a": 1.249280279363733,
+        "calibration_response": 0.16864881242849838,
+        "future_response": [
+          0.27536836135956144,
+          0.4228687562837012
+        ],
+        "calibration_physical": {
+          "f": 0.6520591686289572,
+          "M": 1.9062805436806063,
+          "K": [
+            3.21431355727096,
+            1.6670705356925621
+          ],
+          "scaled_residual": 4.0299758191813157e-17
+        },
+        "future_physical": {
+          "f": 1.2214761403769216,
+          "M": 1.9062805436806063,
+          "K": [
+            3.21431355727096,
+            1.6670705356925621
+          ],
+          "scaled_residual": 0.0
+        },
+        "constraint_violation": 0.0,
+        "verified_within_tolerance": true
+      },
+      {
+        "q": [
+          0.3328605044920156,
+          0.4283710563605901
+        ],
+        "a": 0.696564927907751,
+        "calibration_response": 0.16864881242849844,
+        "future_response": [
+          0.3170296991007494,
+          0.4107948318599624
+        ],
+        "calibration_physical": {
+          "f": 0.2832140241691588,
+          "M": 1.399857653709432,
+          "K": [
+            1.3960982703614195,
+            0.9295134860395333
+          ],
+          "scaled_residual": 4.0299758191813157e-17
+        },
+        "future_physical": {
+          "f": 0.6480583621059228,
+          "M": 1.399857653709432,
+          "K": [
+            1.3960982703614195,
+            0.9295134860395333
+          ],
+          "scaled_residual": 9.961607975679323e-17
+        },
+        "constraint_violation": 0.0,
+        "verified_within_tolerance": true
+      }
+    ],
+    "upper": [
+      {
+        "q": [
+          0.3328605044920156,
+          0.49031877026809817
+        ],
+        "a": 0.8278965878124508,
+        "calibration_response": 0.16864881242849838,
+        "future_response": [
+          0.3236800386287367,
+          0.47991958620944886
+        ],
+        "calibration_physical": {
+          "f": 0.3366117282627981,
+          "M": 1.5908331033144472,
+          "K": [
+            1.6593212606250458,
+            0.8605898377832297
+          ],
+          "scaled_residual": 0.0
+        },
+        "future_physical": {
+          "f": 0.7941347297329966,
+          "M": 1.5908331033144472,
+          "K": [
+            1.6593212606250458,
+            0.8605898377832297
+          ],
+          "scaled_residual": 9.961607975679323e-17
+        },
+        "constraint_violation": 0.0,
+        "verified_within_tolerance": true
+      },
+      {
+        "q": [
+          0.2798821588806616,
+          0.49031877026809817
+        ],
+        "a": 1.4454014963064448,
+        "calibration_response": 0.16864881242849838,
+        "future_response": [
+          0.2789861031405894,
+          0.4892066803501624
+        ],
+        "calibration_physical": {
+          "f": 0.75442421815595,
+          "M": 2.1620455503236333,
+          "K": [
+            3.7189201670931387,
+            1.502479726996761
+          ],
+          "scaled_residual": 8.059951638362631e-17
+        },
+        "future_physical": {
+          "f": 1.4389834229652447,
+          "M": 2.1620455503236333,
+          "K": [
+            3.7189201670931387,
+            1.502479726996761
+          ],
+          "scaled_residual": 0.0
+        },
+        "constraint_violation": 0.0,
+        "verified_within_tolerance": true
+      }
+    ]
+  },
+  "leaf_enclosures": [
+    {
+      "id": 0,
+      "l": [
+        0.2798821588806616,
+        0.4283710563605901
+      ],
+      "u": [
+        0.3328605044920156,
+        0.49031877026809817
+      ],
+      "a": [
+        0.49219801843088706,
+        1.9175014681880493
+      ],
+      "lower": [
+        0.27181200626672364,
+        0.4071670220112082
+      ],
+      "upper": [
+        0.32781400934472205,
+        0.4894266182827436
+      ],
+      "blocked": false
+    }
+  ],
+  "method": "A",
+  "wall_seconds": 0.09018147503957152,
+  "cpu_seconds": 0.089974675,
+  "trajectory": [
+    {
+      "budget": 1,
+      "status": "interval",
+      "lower": [
+        0.27181200626672364,
+        0.4071670220112082
+      ],
+      "upper": [
+        0.32781400934472205,
+        0.4894266182827436
+      ],
+      "baseline_lower": [
+        0.27181200626672364,
+        0.4071670220112082
+      ],
+      "baseline_upper": [
+        0.32781400934472205,
+        0.4894266182827436
+      ],
+      "inner_width": [
+        0.048311677269175235,
+        0.0784118484902
+      ],
+      "lower_endpoint_gap": [
+        0.003556355092837804,
+        0.0036278098487542154
+      ],
+      "upper_endpoint_gap": [
+        0.004133970715985369,
+        0.00021993793258118233
+      ],
+      "leaf_count": 1,
+      "splits": 0,
+      "node_calculations": 1,
+      "discarded_children": 0,
+      "blocked_leaves": 0,
+      "unresolved_transactions": 0,
+      "witnesses_attempted": 5,
+      "witnesses_accepted": 5,
+      "witness_failures": 0,
+      "stop_reason": null,
+      "no_op": false,
+      "no_op_contraction": null,
+      "raw_nesting_discrepancy_max": 0.0,
+      "baseline_match_max": null,
+      "formal_outward_certificate": false,
+      "elapsed_seconds": 0.09015278285369277,
+      "maximum_gap": 0.004133970715985369
+    }
+  ],
+  "gap_type": "float64 outer-to-tolerance-checked-witness diagnostic",
+  "case_id": "final_n2_informative_0",
+  "n": 2,
+  "regime": "informative",
+  "origin": "small synthetic system generated for this benchmark; seed and input design fixed before the methods were compared",
+  "targets": [
+    0,
+    1
+  ],
+  "status_counts_unit": "case-method paired evaluation; not independent sample",
+  "time_to_0.001": {
+    "seconds": null,
+    "event_observed": false,
+    "censor_seconds": 0.09018147503957152
+  },
+  "time_to_0.0001": {
+    "seconds": null,
+    "event_observed": false,
+    "censor_seconds": 0.09018147503957152
+  },
+  "fixed_runtime": {
+    "0.1": {
+      "available": true,
+      "maximum_gap": 0.004133970715985369,
+      "lower": [
+        0.27181200626672364,
+        0.4071670220112082
+      ],
+      "upper": [
+        0.32781400934472205,
+        0.4894266182827436
+      ],
+      "state_seconds": 0.0901791388168931
+    },
+    "0.5": {
+      "available": true,
+      "maximum_gap": 0.004133970715985369,
+      "lower": [
+        0.27181200626672364,
+        0.4071670220112082
+      ],
+      "upper": [
+        0.32781400934472205,
+        0.4894266182827436
+      ],
+      "state_seconds": 0.0901791388168931
+    },
+    "2.0": {
+      "available": true,
+      "maximum_gap": 0.004133970715985369,
+      "lower": [
+        0.27181200626672364,
+        0.4071670220112082
+      ],
+      "upper": [
+        0.32781400934472205,
+        0.4894266182827436
+      ],
+      "state_seconds": 0.0901791388168931
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "baselines",
+  "status": "OK",
+  "records": 220,
+  "failures": 0,
+  "new_records_this_invocation": 220,
+  "wall_seconds_this_invocation": 8.07163091795519,
+  "aggregate_record_wall_s": 8.017295100260526,
+  "aggregate_record_cpu_s": 7.9847095420000125,
+  "max_rss_kib": 173372
+}

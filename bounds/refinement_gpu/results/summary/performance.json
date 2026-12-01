@@ -1,0 +1,42 @@
+{
+  "pilot_same_60_observations_all_four_budgets": {
+    "cpu_wall_s": 720.4118978553452,
+    "gpu_worker_wall_s": 74.39621582999825,
+    "end_to_end_speedup": 9.68344814071657
+  },
+  "gpu_total_reservation_s": 454.3954852591269,
+  "gpu_total_compute_wall_s": 454.3954852591269,
+  "final_cpu_scope": "2300/2400 records; not directly comparable to complete GPU final",
+  "final_gpu_completion": {
+    "planned_budget_records": 2400,
+    "completed_budget_records": 2400,
+    "new_records": 2400,
+    "capped": false,
+    "wall_s": 311.55022294074297,
+    "supporting_cpu_s": 311.55206174200003
+  },
+  "device_event_seconds": 126.86881295510011,
+  "transfer_wall_seconds": 0.20866493275389075,
+  "independent_witness_cpu_seconds": 218.13265773899943,
+  "peak_gpu_memory_bytes": 902656,
+  "measured_worker_cpu_seconds": 452.933831594,
+  "other_worker_cpu_s_including_orchestration_runtime_polling_and_validation": 234.8011738550006,
+  "pure_host_orchestration_separately_timed": "separate saved-pilot profile only",
+  "timing_scope_note": "Device events and CPU time can overlap. Other worker CPU is a measured difference, not a pure orchestration timer. End-to-end worker wall includes all components.",
+  "host_orchestration_profile": {
+    "status": "PASS",
+    "scope": "Timing-only repeat of the 60 pilot observations through eight sub-boxes",
+    "observations": 60,
+    "budget": 8,
+    "setup_wall_s": 1.645746682304889,
+    "inference_wall_s": 3.7904617050662637,
+    "device_launch_wall_including_transfers_and_launch_overhead_s": 2.5305268112570047,
+    "cpu_witness_wall_s": 1.1667890958487988,
+    "host_orchestration_wall_excluding_setup_launch_and_witness_s": 0.09314579796046019,
+    "independent_witness_cpu_s": 1.1658979560000011,
+    "kernel_event_s": 2.5251554454565044,
+    "transfer_wall_s": 0.003625397104769945,
+    "max_endpoint_difference_from_saved_pilot": 0.0,
+    "peak_gpu_tensor_bytes": 90624
+  }
+}

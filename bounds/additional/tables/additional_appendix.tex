@@ -1,0 +1,97 @@
+\section{Calibration comparison, Gaussian ball and relaxation analysis}\label{app:additional}
+This appendix gives the details of three analyses of Section~\ref{sec:experiments}: the comparison of the conservative and the plug-in calibration of the region, the Gaussian ball at the matched level, and the width added by each relaxation of the region. All three use the matched panel of Appendix~\ref{app:design}: the same systems, the same 6,000 observation vectors, and the same two requested targets and thresholds. Guarantees in real arithmetic, float64 numerical results and Monte Carlo estimates are labelled as such.
+
+\subsection{Conservative calibration of the region}\label{app:add-cal}
+\begin{proof}[Proof of Proposition~\ref{prop:conservative}]
+The gauge $\nu$ is the maximum of three functions of $e$, each with a continuous distribution, so $F$ is continuous and there is $t^*$ with $F(t^*)=p$. Since $F$ is nondecreasing, $F(\widehat\kappa_c)<p$ forces $\widehat\kappa_c<t^*$, that is, at least $k$ of the $\nu_i$ lie below $t^*$. The number of $\nu_i$ below $t^*$ is $\mathrm{Bin}(m,p)$, so $\Pr[F(\widehat\kappa_c)<p]\le\Pr[\mathrm{Bin}(m,p)\ge k]\le\eta$. For the expectation, the $F(\nu_i)$ are independent uniform variables and $F(\widehat\kappa_c)$ is their $k$-th order statistic, which has a $\mathrm{Beta}(k,m-k+1)$ distribution with mean $k/(m+1)$.
+\end{proof}
+Conditional on the event $F(\widehat\kappa_c)\ge p$, a fresh error vector, independent of the calibration draws, lies in the region with probability at least $p$, and the coverage statements of Proposition~\ref{thm:report} hold with $1-\alpha_S$ replaced by $p$. The calibrations for $n=3$, $12$ and $30$ each fail with probability at most $\eta$, so by the union bound all three hold together with probability at least $1-3\eta$; no independence between them is needed. One region shape is used throughout, so no correction across shapes arises. These are statements in real arithmetic.
+
+We take $m=200{,}000$, the same draws as the plug-in calibration, $p=0.9501$ and $\eta=10^{-4}$. The smallest $k$ with $\Pr[\mathrm{Bin}(m,p)\ge k]\le\eta$ is $k=190{,}381$ (the tail at this $k$ is $9.88\times10^{-5}$), so $k/m=0.951905$ and $k/(m+1)=0.951900$. Table~\ref{tab:add-cal} gives the resulting scalings. Source coverage is estimated on 4{,}000{,}000 fresh draws per $n$ from a stream disjoint from the calibration draws and from the panel; the standard error is $1.1\times10^{-4}$.
+
+\begin{table}[!htbp]\centering
+\begin{tabular}{@{}rrrrrrrr@{}}\toprule
+ & \multicolumn{2}{c}{Scaling $\kappa$} & & \multicolumn{2}{c}{Target half-width $z_T$} & \multicolumn{2}{c}{Estimated source coverage}\\
+$n$ & plug-in & conservative & increase (\%) & plug-in & conservative & plug-in & conservative\\\midrule
+3 & 1.9043 & 1.9166 & 0.646 & 2.2394 & 2.2539 & 0.949686 & 0.951550\\
+12 & 1.9130 & 1.9250 & 0.630 & 2.2496 & 2.2638 & 0.949951 & 0.951872\\
+30 & 1.9304 & 1.9415 & 0.572 & 2.2701 & 2.2831 & 0.950030 & 0.951884\\
+\bottomrule\end{tabular}
+\caption{Plug-in calibration and conservative calibration ($k=190{,}381$ of $m=200{,}000$). Scalings and half-widths are float64 results; coverage is a Monte Carlo estimate on 4{,}000{,}000 fresh draws per $n$.}\label{tab:add-cal}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+ & & & \multicolumn{2}{c}{Region width} & \multicolumn{2}{c}{Gain over sharp (\%)} & \multicolumn{2}{c}{Gain over cons.\ (\%)}\\
+Cell & Cons. & Sharp & plug-in & conservative & plug-in & conservative & plug-in & conservative\\\midrule
+0 & 0.1036 & 0.1030 & 0.1017 & 0.1018 & 1.32 & 1.17 & 1.91 & 1.76\\
+1 & 0.1834 & 0.1818 & 0.1763 & 0.1769 & 3.03 & 2.67 & 3.91 & 3.55\\
+2 & 0.1569 & 0.1569 & 0.1539 & 0.1543 & 1.91 & 1.65 & 1.91 & 1.65\\
+3 & 0.2095 & 0.2067 & 0.1908 & 0.1912 & 7.71 & 7.50 & 8.93 & 8.72\\
+4 & 0.4467 & 0.4386 & 0.3839 & 0.3854 & 12.48 & 12.13 & 14.06 & 13.71\\
+5 & 0.5204 & 0.4541 & 0.3972 & 0.3984 & 12.54 & 12.28 & 23.67 & 23.44\\
+Pooled & 0.2701 & 0.2569 & 0.2339 & 0.2347 & 8.92 & 8.64 & 13.38 & 13.11\\
+\bottomrule\end{tabular}
+\caption{Mean interval width on the matched panel with the plug-in and the conservative calibration, 1,000 observation vectors per cell. Cons.: conservative propagation. Gains are ratios of mean widths from unrounded values.}\label{tab:add-widths}
+\end{table}
+
+With the conservative calibration, joint response coverage is 1.000 in every cell and no false decision occurs in 36{,}000 opportunities. Determinate decisions are 76.06\% against 76.17\% for the plug-in calibration: 39 are lost, 0 gained and 0 reversed. The scaling is computed once, before any observation is processed, and the computation per observation is the same for both calibrations.
+
+\subsection{The Gaussian ball at the matched level}\label{app:add-ball}
+The ball is $\{e:\|e\|_2^2\le\chi^2_n(0.95)\}$, with radius 2.7955, 4.5854 and 6.6161 at $n=3$, $12$ and $30$. Its source coverage is exactly 0.95. For a fixed source the response is monotone in the scale, so only the two scale endpoints are searched.
+
+\paragraph{Bracketing the projection at $n=3$.}
+An inner bound comes from feasible points: a grid of 20,000 points in the ball plus the six axis points, each evaluated at both scale endpoints, followed by local refinement from the best grid point and ten random starts; every refined point is re-evaluated before it is accepted. An outer bound comes from branch and bound over boxes in the error space. A box in $e$ is a rectangle in $q$, so Theorem~\ref{thm:target} gives the exact response range over the box, which bounds the range over the part of the box inside the ball. Boxes that cannot meet the ball are discarded, each box is first shrunk to the smallest box containing its intersection with the ball, and the search is best-first with bisection of the widest coordinate. A search stops when outer and inner bounds are within $1\times10^{-6}$ or after 1,200 box evaluations. Of the 12{,}000 endpoint searches, 7{,}868 reached the tolerance and the rest stopped at the limit on box evaluations; the largest remaining gap is $1.94\times10^{-5}$ and the median $9.92\times10^{-7}$. No feasible value fell outside an outer bound. The outer bound is a float64 evaluation of a bound that is valid in real arithmetic; it is not a rigorous interval-arithmetic enclosure.
+
+\begin{table}[!htbp]\centering
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+ & & Indep. & \multicolumn{2}{c}{Region} & & \multicolumn{2}{c}{Ball projection} & Ball wider\\
+Cell & Sharp & rect. & plug-in & conservative & Profile & inner & outer & than sharp (\%)\\\midrule
+0 & 0.1030 & 0.1029 & 0.1017 & 0.1018 & 0.1010 & 0.106724 & 0.106726 & 3.60\\
+1 & 0.1818 & 0.1815 & 0.1763 & 0.1769 & 0.1732 & 0.197921 & 0.197925 & 8.88\\
+2 & 0.1569 & 0.1567 & 0.1539 & 0.1543 & 0.1509 & 0.166322 & 0.166327 & 6.00\\
+Pooled & 0.1472 & 0.1471 & 0.1439 & 0.1444 & 0.1417 & 0.156989 & 0.156993 & 6.63\\
+\bottomrule\end{tabular}
+\caption{Mean interval width at $n=3$, 1,000 observation vectors per cell. Indep.\ rect.: exact independent rectangle. The inner and outer columns bracket the exact projection of the 0.95 ball. Every method covers every response vector jointly.}\label{tab:add-ball3}
+\end{table}
+
+Table~\ref{tab:add-ball3} gives the widths. The paired difference between the ball's outer bracket and the sharp rectangle is $+0.009758$, with a 95\% interval of $[+0.009728,+0.009789]$ from 10,000 resamples of whole observation vectors within systems. Cells 0 and 1 share systems and standardized noise, so their vectors are resampled jointly, with the same replicate indices; cell 2 is resampled separately. The interval is conditional on the five systems of each cell. Of 18{,}000 threshold decisions, the ball loses 271 that the sharp rectangle makes and gains 0.
+
+\paragraph{Bounds at $n=12$ and $30$.}
+At $n=12$ and $30$ we do not run branch and bound; the ball is bounded from both sides without a tight bracket. A lower bound on its width uses feasible points only: the two points at distance $R_n$ along the requested target's axis, and ten local starts per endpoint. An outer bound applies the region's product superset and dual bound with the three region parameters all set to the ball radius, so that the coordinate slabs are inactive. Table~\ref{tab:add-ballN} reports both. The lower bound exceeds the sharp width on every vector--target pair.
+
+\begin{table}[!htbp]\centering
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+ & & \multicolumn{2}{c}{Region} & \multicolumn{2}{c}{Ball} & \multicolumn{2}{c}{Ball wider than sharp (\%)} & Pairs with lower\\
+Cell & Sharp & plug-in & conservative & lower & outer & lower & outer & bound above sharp\\\midrule
+3 & 0.2067 & 0.1908 & 0.1912 & 0.2292 & 0.2415 & 10.88 & 16.81 & 2{,}000/2{,}000\\
+4 & 0.4386 & 0.3839 & 0.3854 & 0.5117 & 0.5484 & 16.65 & 25.02 & 2{,}000/2{,}000\\
+5 & 0.4541 & 0.3972 & 0.3984 & 0.6222 & 0.6657 & 37.02 & 46.58 & 2{,}000/2{,}000\\
+Pooled & 0.3665 & 0.3240 & 0.3250 & 0.4544 & 0.4852 & 23.98 & 32.38 & 6{,}000/6{,}000\\
+\bottomrule\end{tabular}
+\caption{Mean interval width at $n=12$ (cells 3 and 4) and $n=30$ (cell 5), 1,000 observation vectors per cell. Ball lower: a lower bound on the width of the 0.95 ball's projection from feasible points. Ball outer: an outer bound. The exact projection lies between the two.}\label{tab:add-ballN}
+\end{table}
+
+\paragraph{Fixed scale.}
+With the scale of cell 4 fixed at its true value $a/S=0.1$, the setting of Table~\ref{tab:scale}, the ball covers all 1,000 response vectors and its mean width lies between $0.4096$ and $0.4787$ against $0.3717$ for the sharp rectangle, that is, 10.20\% to 28.80\% wider.
+
+\paragraph{Exact independent rectangle.}
+Under independent errors the rectangle with half-width $\Phi^{-1}((1+0.95^{1/n})/2)$ has source coverage exactly 0.95; the half-widths are 2.3877, 2.8578 and 3.1368 against 2.3940, 2.8653 and 3.1440 for Bonferroni. With sharp propagation it is 0.13\% narrower than the Bonferroni rectangle pooled over the panel and gains 21 of 36{,}000 threshold decisions. The union bound is therefore not what makes the rectangle wide.
+
+\subsection{Width added by each relaxation of the region at $n=3$}\label{app:add-relax}
+The analysis uses the first observation vector of the first four systems of each of cells 0, 1 and 2, 12 vectors in all, with both requested targets and both endpoints, under the plug-in and the conservative calibration. For each endpoint four quantities are computed: the extremum over $\mathcal Q$ with no pinning, by the branch and bound of Appendix~\ref{app:add-ball} with boxes discarded when they cannot meet $\mathcal Q$; the extremum over the product superset $\mathcal Q_i$ of Proposition~\ref{prop:pin}, with the target pinned, by branch and bound over the competitor block; the dual of Remark~\ref{rem:dual} with every inner maximum solved to $10^{-10}$ and no padding; and the implemented padded dual. All 192 branch-and-bound searches reached a tolerance of $1\times10^{-9}$ within 40{,}000 box evaluations. At every endpoint the four quantities are nested up to the solver tolerances: $10^{-9}$ for each bracketed extremum and $10^{-10}$ for the inner maxima of the dual.
+
+\begin{table}[!htbp]\centering
+\begin{tabular}{@{}llrrrr@{}}\toprule
+Calibration & Step & Minimum & Median & Maximum & Median, \% of width\\\midrule
+Plug-in & $\mathcal Q\to\mathcal Q_i$ & $7.13\times10^{-5}$ & $4.41\times10^{-4}$ & $2.76\times10^{-3}$ & 0.323\\
+Plug-in & $\mathcal Q_i\to$ dual & $-1.50\times10^{-9}$ & $-3.46\times10^{-10}$ & $6.70\times10^{-7}$ & -0.000\\
+Plug-in & dual $\to$ padded & $8.39\times10^{-6}$ & $6.74\times10^{-5}$ & $3.68\times10^{-4}$ & 0.061\\
+Conservative & $\mathcal Q\to\mathcal Q_i$ & $7.20\times10^{-5}$ & $4.45\times10^{-4}$ & $2.79\times10^{-3}$ & 0.326\\
+Conservative & $\mathcal Q_i\to$ dual & $-1.43\times10^{-9}$ & $-3.45\times10^{-10}$ & $7.21\times10^{-7}$ & -0.000\\
+Conservative & dual $\to$ padded & $8.46\times10^{-6}$ & $6.80\times10^{-5}$ & $3.72\times10^{-4}$ & 0.061\\
+\bottomrule\end{tabular}
+\caption{Width added by each relaxation of the region on the 12 observation vectors (24 vector--target pairs per calibration). A width combines two bracketed endpoints, each known to $10^{-9}$, so width differences down to $-2\times10^{-9}$ are within the solver tolerance.}\label{tab:add-relax}
+\end{table}
+
+Table~\ref{tab:add-relax} gives the width added at each step. Endpoint by endpoint, the dual differs from the bracketed $\mathcal Q_i$ extrema by at most $7.2\times10^{-7}$: at 82 of the 96 endpoints the difference is at most $10^{-8}$, and at the other 14, all lower endpoints in cell 1, the dual lies outside the bracket by $1.7\times10^{-7}$ to $7.2\times10^{-7}$. Proposition~\ref{prop:gap} gives a zero step under concavity; these 14 differences may be a duality gap or the tolerance of the dual solve, and the analysis does not distinguish the two. With the plug-in calibration the mean widths are 0.146867 for the exact extrema over $\mathcal Q$, 0.148001 for the reported interval and 0.151328 for the sharp rectangle; $\mathcal Q$ is narrower than sharp on 24 of 24 pairs and so is the reported interval. The three relaxations give up 19.5\% of the attainable advantage over sharp at the median (range 2.3--67.0\%) with the plug-in calibration and 21.6\% (2.5--74.6\%) with the conservative one. The multistart comparison of Table~\ref{tab:gap} measured only the dual and the padding on $\mathcal Q_i$; the present analysis adds the superset step, which is the largest.

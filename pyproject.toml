@@ -1,0 +1,21 @@
+[project]
+name = "binding-profile-bounds"
+version = "1.0.0"
+description = "Sharp intervention bounds from one binding profile under a single-resource conservation model"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+experiments = ["matplotlib", "mpmath"]
+gpu = ["torch"]
+test = ["pytest", "mpmath"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "bounds/tests", "bounds/panel/tests", "bounds/additional/tests"]

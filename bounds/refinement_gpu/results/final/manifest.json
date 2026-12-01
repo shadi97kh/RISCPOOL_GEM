@@ -1,0 +1,1 @@
+{"rows": 600, "phase": "final", "batching": "one split per active observation; all children jointly projected", "budget_order": [1, 8, 32, 128]}

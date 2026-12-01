@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# outputs that the scripts write into the tree
+bounds/figures/*.pdf
+bounds/figures/*.png
+bounds/figures/*.svg
+bounds/panel/figures/
+bounds/benchmark/figures/*
+!bounds/benchmark/figures/.gitignore
+bounds/verification_report.json
+bounds/counterexamples.json
+bounds/panel/main_findings.json
+bounds/results/smoke/
+*_pilot/
+bounds/**/results/summary/*.tex
+bounds/additional/logs/
+bounds/additional/results/manifest_*.json
+bounds/additional/results/runtime_*.json
+bounds/additional/results/*.lock
+bounds/additional/results/*.part
+bounds/additional/results/superseded/
+bounds/additional/results/*_rerun*
+bounds/refinement/results/verification.json

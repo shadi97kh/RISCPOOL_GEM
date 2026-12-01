@@ -1,0 +1,1 @@
+{"run_id":"smoke","seed":50000,"n":[10],"sigma":[0.05],"a_ratio":[0.1],"perturbations":["increase"],"replicates":10,"targets":[0,1,2,3,4],"alpha":0.05,"a_design_ratio":[0.0001,100],"plugin_ratios":[0.01,0.1,1],"thresholds":[0.25,0.5,0.75],"wall_cap_seconds":7200,"threads":1,"dtype":"float64"}

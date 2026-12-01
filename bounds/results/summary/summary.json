@@ -1,0 +1,235 @@
+{
+  "core": [
+    {
+      "method": "conservative",
+      "replicates": 7200,
+      "covered": 7199,
+      "min_scenario_coverage": 0.995,
+      "max_scenario_coverage": 1.0,
+      "mean_width": 0.4327110422669691,
+      "mean_seconds": 0.002467066122270706
+    },
+    {
+      "method": "sharp",
+      "replicates": 7200,
+      "covered": 7198,
+      "min_scenario_coverage": 0.995,
+      "max_scenario_coverage": 1.0,
+      "mean_width": 0.4309518063471791,
+      "mean_seconds": 0.012134091213099761
+    }
+  ],
+  "calibration": [
+    {
+      "kind": "informative",
+      "sigma": 0.05,
+      "replicates": 200,
+      "covered": 192,
+      "coverage": 0.96,
+      "coverage_ci_lower": 0.923067931799067,
+      "coverage_ci_upper": 0.9795943679338476,
+      "mean_prediction_width_nonempty": 0.021858606522817802,
+      "before_width": 0.11811767902096632,
+      "empty": 0,
+      "unbounded": 0
+    },
+    {
+      "kind": "informative",
+      "sigma": 0.2,
+      "replicates": 200,
+      "covered": 191,
+      "coverage": 0.955,
+      "coverage_ci_lower": 0.9167032959981803,
+      "coverage_ci_upper": 0.976147456998507,
+      "mean_prediction_width_nonempty": 0.058733611643526216,
+      "before_width": 0.11811767902096632,
+      "empty": 0,
+      "unbounded": 0
+    },
+    {
+      "kind": "near_null",
+      "sigma": 0.05,
+      "replicates": 200,
+      "covered": 192,
+      "coverage": 0.96,
+      "coverage_ci_lower": 0.923067931799067,
+      "coverage_ci_upper": 0.9795943679338476,
+      "mean_prediction_width_nonempty": 0.11803311012162576,
+      "before_width": 0.11811767902096632,
+      "empty": 8,
+      "unbounded": 191
+    },
+    {
+      "kind": "near_null",
+      "sigma": 0.2,
+      "replicates": 200,
+      "covered": 191,
+      "coverage": 0.955,
+      "coverage_ci_lower": 0.9167032959981803,
+      "coverage_ci_upper": 0.976147456998507,
+      "mean_prediction_width_nonempty": 0.11811767902096632,
+      "before_width": 0.11811767902096632,
+      "empty": 9,
+      "unbounded": 191
+    },
+    {
+      "kind": "no_op",
+      "sigma": 0.05,
+      "replicates": 200,
+      "covered": 192,
+      "coverage": 0.96,
+      "coverage_ci_lower": 0.923067931799067,
+      "coverage_ci_upper": 0.9795943679338476,
+      "mean_prediction_width_nonempty": 0.11811767902096636,
+      "before_width": 0.11811767902096632,
+      "empty": 8,
+      "unbounded": 192
+    },
+    {
+      "kind": "no_op",
+      "sigma": 0.2,
+      "replicates": 200,
+      "covered": 191,
+      "coverage": 0.955,
+      "coverage_ci_lower": 0.9167032959981803,
+      "coverage_ci_upper": 0.976147456998507,
+      "mean_prediction_width_nonempty": 0.11811767902096632,
+      "before_width": 0.11811767902096632,
+      "empty": 9,
+      "unbounded": 191
+    }
+  ],
+  "baselines": [
+    {
+      "kind": "generic",
+      "replicates": 20,
+      "covered": 20,
+      "coverage": 1.0,
+      "coverage_ci_lower": 0.8388748419471806,
+      "coverage_ci_upper": 1.0,
+      "mean_width": 0.43723692353129245,
+      "fit_attempts": 120,
+      "failed_fit_attempts": 0,
+      "missing_interval_replicates": 0,
+      "max_endpoint_error": 3.4390901237912885e-10,
+      "mean_seconds": 0.03566682527307421,
+      "interpretation": "same box; compare to proved endpoint"
+    },
+    {
+      "kind": "profile",
+      "replicates": 200,
+      "covered": 200,
+      "coverage": 1.0,
+      "coverage_ci_lower": 0.9811546736227335,
+      "coverage_ci_upper": 1.0,
+      "mean_width": 0.3283908042417866,
+      "fit_attempts": 1200,
+      "failed_fit_attempts": 1,
+      "missing_interval_replicates": 0,
+      "max_endpoint_error": null,
+      "mean_seconds": 0.036519792973995206,
+      "interpretation": "local optimizer only; profile chi-square cutoff asymptotic"
+    }
+  ],
+  "runtime": [
+    {
+      "n": 10,
+      "repeats": 20,
+      "shift_median_seconds": 0.0013020543847233057,
+      "five_target_median_seconds": 0.006403709528967738
+    },
+    {
+      "n": 100,
+      "repeats": 20,
+      "shift_median_seconds": 0.0019559257198125124,
+      "five_target_median_seconds": 0.009749814867973328
+    },
+    {
+      "n": 1000,
+      "repeats": 20,
+      "shift_median_seconds": 0.004214938962832093,
+      "five_target_median_seconds": 0.020672619342803955
+    }
+  ],
+  "resources": [
+    {
+      "run_id": "smoke",
+      "name": "simulate",
+      "status": "OK",
+      "records": 10,
+      "failures": 0,
+      "new_records_this_invocation": 10,
+      "wall_seconds_this_invocation": 0.12391453515738249,
+      "aggregate_record_wall_s": 0.12124117510393262,
+      "aggregate_record_cpu_s": 0.12123836100000007,
+      "max_rss_kib": 560660
+    },
+    {
+      "run_id": "core",
+      "name": "simulate",
+      "status": "OK",
+      "records": 7200,
+      "failures": 0,
+      "new_records_this_invocation": 0,
+      "wall_seconds_this_invocation": 0.6487617339007556,
+      "aggregate_record_wall_s": 114.36175946006551,
+      "aggregate_record_cpu_s": 114.36368175699955,
+      "max_rss_kib": 195040
+    },
+    {
+      "run_id": "calibration",
+      "name": "calibration",
+      "status": "OK",
+      "records": 1200,
+      "failures": 0,
+      "new_records_this_invocation": 1200,
+      "wall_seconds_this_invocation": 1.1618408528156579,
+      "aggregate_record_wall_s": 1.0549867115914822,
+      "aggregate_record_cpu_s": 1.0552824019999978,
+      "max_rss_kib": 172584
+    },
+    {
+      "run_id": "baselines",
+      "name": "baselines",
+      "status": "OK",
+      "records": 220,
+      "failures": 0,
+      "new_records_this_invocation": 220,
+      "wall_seconds_this_invocation": 8.07163091795519,
+      "aggregate_record_wall_s": 8.017295100260526,
+      "aggregate_record_cpu_s": 7.9847095420000125,
+      "max_rss_kib": 173372
+    },
+    {
+      "run_id": "sensitivity",
+      "name": "sensitivity",
+      "status": "OK",
+      "records": 2000,
+      "failures": 0,
+      "new_records_this_invocation": 2000,
+      "wall_seconds_this_invocation": 39.92963438015431,
+      "aggregate_record_wall_s": 39.464348622597754,
+      "aggregate_record_cpu_s": 39.45992137500008,
+      "max_rss_kib": 180932
+    },
+    {
+      "run_id": "runtime",
+      "name": "runtime",
+      "status": "OK",
+      "records": 60,
+      "failures": 0,
+      "new_records_this_invocation": 60,
+      "wall_seconds_this_invocation": 0.9276457619853318,
+      "aggregate_record_wall_s": 0.9219849659129977,
+      "aggregate_record_cpu_s": 0.9219034979999997,
+      "max_rss_kib": 182200
+    }
+  ],
+  "coverage_scope": "Wilson intervals within each fixed scenario; no target pseudo-replication; aggregate min/max are descriptive",
+  "fit_counts": {
+    "constrained_optimizer_attempts": 1320,
+    "failed_optimizer_attempts": 1,
+    "arbitrary_scale_core_plugin_estimates": 21600,
+    "neural_training": 0
+  }
+}

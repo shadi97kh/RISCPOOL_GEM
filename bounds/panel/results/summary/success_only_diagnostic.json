@@ -1,0 +1,6 @@
+{
+  "narrow_reports": 339,
+  "narrow_covered": 338,
+  "success_only_coverage_diagnostic": 0.9970501474926253,
+  "qualification": "conditional diagnostic only, no nominal conditional guarantee"
+}

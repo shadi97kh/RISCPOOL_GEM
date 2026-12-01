@@ -1,0 +1,28 @@
+{
+  "tau40": {
+    "starts": 36000,
+    "failed_starts": 67,
+    "failure_messages": {
+      "Positive directional derivative for linesearch": 67
+    },
+    "fits_ending_on_tau_bound": 0,
+    "max_endpoint_error_vs_sharp": 0.00012614457102919086,
+    "tau_range_min": -40.0,
+    "tau_range_max": 40.0
+  },
+  "conservation": {
+    "starts": 36000,
+    "failed_starts": 67,
+    "failure_messages": {
+      "Positive directional derivative for linesearch": 67
+    },
+    "fits_ending_on_tau_bound": 0,
+    "max_endpoint_error_vs_sharp": 0.00012614457102919086,
+    "tau_range_min": -2.9130177902103447,
+    "tau_range_max": 8.036506241424028
+  },
+  "tau40_reproduces_panel": {
+    "starts_compared": 36000,
+    "identical": 36000
+  }
+}

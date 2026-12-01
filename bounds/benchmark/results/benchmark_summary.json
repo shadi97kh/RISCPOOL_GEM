@@ -1,0 +1,59 @@
+{
+  "methods": [
+    {
+      "method": "A",
+      "cases": 16,
+      "primary_solved": 0,
+      "strict_solved": 0,
+      "time_caps": 0,
+      "leaf_caps": 0,
+      "empty": 0,
+      "refusals": 0,
+      "missing_gap": 0,
+      "mean_wall_seconds": 0.04357316784444265,
+      "median_maximum_gap": 0.07244813281524363,
+      "mean_width": 0.25149734179270555,
+      "gap_type": "float64 outer-to-tolerance-checked-witness diagnostic",
+      "mean_CPU_seconds": 0.04355721287500044
+    },
+    {
+      "method": "B",
+      "cases": 16,
+      "primary_solved": 3,
+      "strict_solved": 3,
+      "time_caps": 12,
+      "leaf_caps": 1,
+      "empty": 0,
+      "refusals": 0,
+      "missing_gap": 0,
+      "mean_wall_seconds": 2.7747091370692942,
+      "median_maximum_gap": 0.015416799606684933,
+      "mean_width": 0.22989214618883155,
+      "gap_type": "float64 outer-to-tolerance-checked-witness diagnostic",
+      "mean_CPU_seconds": 2.7743372681875003
+    },
+    {
+      "method": "C",
+      "cases": 16,
+      "primary_solved": 0,
+      "strict_solved": 0,
+      "time_caps": 16,
+      "leaf_caps": 0,
+      "empty": 0,
+      "refusals": 0,
+      "missing_gap": 0,
+      "mean_wall_seconds": 3.0027286982221995,
+      "median_maximum_gap": 0.0882550607439008,
+      "mean_width": 0.30064441907444933,
+      "gap_type": "exact-rational outer-to-certified-feasible-point enclosure",
+      "mean_CPU_seconds": 3.0025047378750007
+    }
+  ],
+  "paired_cases": 16,
+  "case_method_records": 48,
+  "sampling_uncertainty": "none asserted; descriptive paired fixed cases",
+  "specialized_nesting_violations": [],
+  "certified_generic_witness_exclusions_by_float_methods": [],
+  "all_unfavorable_outcomes_retained": true,
+  "max_case_wall_seconds": 3.0709157697856426
+}
